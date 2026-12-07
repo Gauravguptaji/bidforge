@@ -1,0 +1,23 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local databases & vector stores
+*.db
+*.db-shm
+*.db-wal
+chroma_db/
+documents/
+results/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# IDE
+.DS_Store
