@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     embedding_dimensions: int = 1536
 
     # Local PII / NDA Scrubbing
-    pii_encryption_key: str = ""
+    pii_encryption_key: str = "FQlav2D_lDtM8LAfwJoKQuSdJkWGkG_6qZ02iGR9CqY="
     pii_detection_enabled: bool = True
     pii_review_gate: bool = True
     pii_min_confidence: float = 0.5
